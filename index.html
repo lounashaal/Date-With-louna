@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Date planner</title>
+    <link rel="stylesheet" href="Datestyle.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+  <div id="step-1" class="card">
+    <div class="icon">❤️</div>
+    <h1>Will you go on a date with me??</h1>
+    <div class="button-container">
+       <button id="yes-btn" class="btn primary-btn">Yes</button>
+       <button class="btn secondary-btn">No</button>
+    </div>
+  </div>  
+
+  <div id="step-2" class="card hidden">
+    <div class="icon">🥳</div>
+    <h1>🎉 no way. NO WAY!</h1>
+    <p>I had a whole speech prepared for if you said no 😅</p>
+    <div class="button-container">
+       <button id="next-to-date" class="btn primary-btn">okay okay! -></button>
+    </div>   
+  </div>
+
+  <div id="step-3" class="card hidden">
+    <div class="icon">📅</div>
+    <h1>So...when are you free?</h1>
+    <div class="input-group">
+        <label>Pick a Day! ✨</label>
+        <input type="date" id="date-input">
+    </div>
+    <div class="input-group">
+        <label>Pick a Time! ⏰</label>
+        <input type="time" id="time-input">
+    </div>
+    <div class="button-container">
+        <button id="next-to-food" class="btn primary-btn">Next ➡️</button>
+    </div>
+  </div>
+
+  <div id="step-4" class="card hidden">
+    <div class="icon">🗺️</div>
+    <h1>Where should we go?</h1>
+    <p>Pick a place! ✨</p>
+    
+    <div class="places-grid">
+        <label class="place-card">
+            <input type="radio" name="place" value="Nash Bakery ☕">
+            <div class="place-content">
+                <img src="5829932782065487598.jpg" alt="nashbakery">
+                <span>Nash Bakery</span>
+            </div>
+        </label>
+
+        <label class="place-card">
+            <input type="radio" name="place" value="Black Out ☕">
+            <div class="place-content">
+                <img src="5825429182438116869.jpg" alt="black out">
+                <span>Black Out</span>
+            </div>
+        </label>
+
+        <label class="place-card">
+            <input type="radio" name="place" value="Yasmina 🌸">
+            <div class="place-content">
+                <img src="5825429182438116873.jpg" alt="yasmina">
+                <span>Yasmina</span>
+            </div>
+        </label>
+
+        <label class="place-card">
+            <input type="radio" name="place" value="Pizza Hut 🍕">
+            <div class="place-content">
+                <img src="5825429182438116874.jpg" alt="pizza hut">
+                <span>Pizza Hut</span>
+            </div>
+        </label>
+
+        <label class="place-card">
+            <input type="radio" name="place" value="Saudi Box 📦">
+            <div class="place-content">
+                <img src="5829932782065487594.jpg" alt="saudibox">
+                <span>Saudi Box</span>
+            </div>
+        </label>
+    
+        <label class="place-card">
+            <input type="radio" name="place" value="Breeze 🌊">
+            <div class="place-content">
+                <img src="5825429182438116868.jpg" alt="breeze">
+                <span>Breeze</span>
+            </div>
+        </label>
+    </div> 
+   
+    <div class="button-container">
+    <button id="finish-btn" class="btn primary-btn">Confirm Date 🏁</button>
+</div>
+  </div>
+
+  <div id="step-5" class="card hidden">
+    <div class="icon">💌</div>
+    <h1 style="color: #ff477e !important; font-size: 24px;">It's a date!</h1>
+    <hr>
+    <div class="summary">
+      <p>📅 Day: <span id="summary-date">-</span></p>
+      <p>⏰ When: <span id="summary-time">-</span></p>
+      <p>📍 Place: <span id="summary-place">-</span></p>
+    </div>
+    <button id="copy-btn" class="btn success-btn">Copy plan & text me</button>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>

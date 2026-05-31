@@ -1,0 +1,118 @@
+body{
+background-color: #ffeef2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.card{
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  max-width: 380px;
+  width: 100%;
+  box-sizing: border-box;
+}
+.hidden{
+    display: none;
+}
+.icon{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+h1{
+color:#333;
+font-size: 22px;
+line-height: 1.6;
+margin-bottom: 15px;
+}
+.button-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.primary-btn { background-color: #ff477e; color: white; }
+.secondary-btn { background-color: #f0f0f0; color: #666; }
+.success-btn { background-color: #2ec4b6; color: white; width: 100%; margin-top: 15px; }
+
+.btn:hover { transform: scale(1.03); }
+
+.input-group {
+  text-align: right;
+  margin-bottom: 15px;
+}
+.input-group label { display: block; margin-bottom: 5px; color: #505050; font-weight: bold;}
+.input-group input {
+  width: 100%; padding: 10px; border: 2px solid #ffd0dd; border-radius: 10px; font-size: 16px; box-sizing: border-box;
+}
+.summary {
+  background: #fff5f7; border-radius: 12px; padding: 15px; text-align: left; margin: 20px 0; border: 1px dashed #ff477e;
+}
+.summary p { margin: 8px 0; color: #333; }
+.summary span{
+font-weight: bold;
+color: #ff477e;
+}
+hr{
+border: none;
+border-top: 1px solid #ffe0e6;
+margin: 15px 0 ;
+}
+
+.places-grid{
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 15px;
+margin-top: 15px;
+}
+.places-grid input[type="radio"]{
+    display: none;
+}
+.place-content{
+border:2px solid #f0f0f0 ;
+border-radius: 15px;
+overflow: hidden;
+cursor: pointer;
+transition: all 0.2s ease ;
+background: white;
+}
+.place-content img {
+width: 100%;
+height: 110px;
+object-fit: cover;
+display: block;
+}
+.place-content span {
+  display: block;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+}
+.place-content:hover{
+  transform: translateY(-3px);
+  border-color: #ff477e;
+
+}
+
+.place-card input[type="radio"]:checked + .place-content {
+  border-color: #ff477e;
+  background-color: #fff0f3;
+  box-shadow: 0 5px 15px rgba(255, 71, 126, 0.2);
+}
